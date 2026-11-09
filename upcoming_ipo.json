@@ -1,1 +1,18 @@
-[]
+[
+    {
+        "ticker_code": "ANDA",
+        "company": "PT Andalan Artha Primanusa Tbk",
+        "book_building_period": "05 Nov 2026 - 17 Nov 2026",
+        "book_building_price_range": "158 - 189",
+        "sector": "Energy ",
+        "sub_sector": "Oil, Gas & Coal Equipment & Services",
+        "line_of_business": "Other Mining and Excavation Support Activities",
+        "company_overview": "PT Andalan Artha Primanusa Tbk (\u201cCompany\u201d) is a company founded in 2014 and operates in the field of Mining and Other Excavation Support Activities (KBLI 09900). With more than 8 (eight) years of experience in the mining contractor services industry, the Company provides mining operational services and solutions that are oriented towards work safety, operational discipline, productivity and sustainability of business activities. In carrying out its business activities, the Company always prioritizes operational standards that are measurable and oriented towards achieving results, as well as building strategic partnerships with mining industry players. In line with business development, the Company also diversified its operational activities, initially focusing on coal commodities, then expanding its business scope to the nickel mining sector. Currently, the Company carries out operational activities in 7 (seven) mining locations (sites) spread across 4 (four) provinces in Indonesia, namely Central Kalimantan with 2 (two) coal mining locations, South Sumatra with 3 (three) coal mining locations, North Maluku with 1 (one) nickel mining location, and East Kalimantan with 1 (one) coal mining location., With this operational scope, the Company continues to develop its capabilities and business reach to support the needs of the mining sector in a sustainable manner.,",
+        "address": "JL. Plaju No.11, Kebon Melati,\r\nTanah Abang, Kota Adm. Jakarta Pusat, DKI Jakarta 10230",
+        "website": "https://www.andalan-nusantara.com",
+        "number_of_shares_offered": 16760000.0,
+        "percent_of_total_shares": 25.1,
+        "participant_admin": "HP - HENAN PUTIHRAI SEKURITAS",
+        "underwriter": "HP - HENAN PUTIHRAI SEKURITAS"
+    }
+]
